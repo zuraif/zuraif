@@ -9,15 +9,15 @@ From KiCad schematics and B-Rep CAD enclosures to real-time state observers and 
 
 ### Selected Systems
 
-| System | Domain | Implementation & Output |
+| System | Domain | Verified Engineering Specs |
 | :--- | :--- | :--- |
-| [**LASTLINK**](https://github.com/zuraif/LASTLINK) | Embedded · RF | Decentralized 433 MHz LoRa mesh transceiver (ESP32 + SX1278 + NEO-6M + SSD1306), 44-byte keyed binary protocol, 65×118 mm 2-layer KiCad Shield v5.0, and 31.6 mm slim enclosure. |
-| [**Agentic-Skills**](https://github.com/zuraif/Agentic-Skills) | EDA · CAD | Reusable AI-agent engineering skills: `pcbmaker` (KiCad 8+ layout, FreeRouting, ERC/DRC/parity, Gerbers/STEP) and `cad-techpack` (CadQuery B-Rep `.step`/`.stl`, kerf `.dxf`, ISO 128 A3 PDFs). |
-| [**PINN Fault Detection**](https://zuraif.github.io/#/projects/mit-reactor-observer) | Control · DAQ | 4-channel real-time chemical reactor monitoring (`Tr`, `Tj`, `Ca`, `Cb`) and disturbance-decoupled observer-residual fault isolation via digital DAQ, MATLAB/Simulink, and Python. |
-| [**PCG Cardiac Classifier**](https://zuraif.github.io/#/projects/ecg-cardiac-ml) | DSP · ML | MATLAB & Python signal pipeline with adaptive bandpass denoising, segmentation, and MFCC feature extraction — 94.6% accuracy across 5 cardiac anomaly classes (1,000 samples, 80:20 split). |
+| [**LASTLINK**](https://github.com/zuraif/LASTLINK) | Embedded · RF · CAD | `ESP32-DevKitC-38P` + `Ra-02` (`SX1278`, 433 MHz LoRa) + `NEO-6M` + `SSD1306` OLED; 44-byte packed binary protocol (keyed `FNV-1a` MAC, `DIO0` Light Sleep wake, `192.168.4.1` triage AP); `65.0 × 118.0 mm` 2-layer `1.60 mm` FR-4 KiCad 8 PCB; `71.50 × 124.50 × 31.60 mm` PETG + 3 mm kerf-compensated (`0.15 mm`) acrylic enclosure. |
+| [**Agentic-Skills**](https://github.com/zuraif/Agentic-Skills) | EDA · CAD Automation | `pcbmaker` (KiCad 8+ `pcbnew`, `kicad-cli`, FreeRouting `.dsn`, ERC/DRC/parity gates, Gerbers/STEP) and `cad-techpack` (`params.json` SSOT, `CadQuery` B-Rep `.step`/`.stl`, `ezdxf` R12 kerf `.dxf`, `Typst`/`VTK` A3 `ISO 128` / `ISO 2768-m` 3-sheet PDFs). |
+| **CSTR Fault Observer** *(MIT)* | Control · DAQ | 4-state (`CA`, `CB`, `T`, `Tj`) nonlinear chemical reactor ODE & real-time digital DAQ observer-residual framework (`Tr`, `Tj`, `Ca`, `Cb`) for disturbance-decoupled fault isolation in `Python` (`SciPy`, `NumPy`) and `MATLAB / Simulink`. |
+| **PCG / Cardiac Classifier** | DSP · ML | Adaptive `pwelch` PSD bandpass denoising + `db6` 4-level Stationary Wavelet Transform (`50–150 Hz` / `150–400 Hz`) segmentation in `MATLAB`, paired with `MFCC` feature extraction and `Python` supervised ML (`94.6%` accuracy across 5 classes, `1,000` samples, `80:20` split). |
 
 ### Core Stack
 
-- **Embedded & RF:** Embedded C/C++ · ESP32 · STM32 · 433 MHz LoRa (SX1278) · UART / SPI / I2C / CAN · RTOS
-- **EDA & Mechanical CAD:** KiCad 8+ (2-layer PCBs, ERC/DRC, Gerbers/STEP) · CadQuery / Onshape (B-Rep `.step`/`.stl`, laser `.dxf`, ISO 128 drawings)
-- **Control, DSP & ML:** MATLAB / Simulink · Python · State-Space Observers · LabVIEW DAQ · MFCC / supervised ML
+- **Embedded & RF:** `Embedded C/C++` (`Arduino-ESP32`, `PlatformIO`) · `ESP32-WROOM-32` · `STM32` · `SX1278` (433 MHz LoRa) · `NEO-6M` GNSS · `VSPI` / `I2C` / `UART` / `CAN`
+- **EDA & Mechanical CAD:** `KiCad 8+` (`kicad-cli`, `pcbnew`, FreeRouting, Gerbers/STEP) · `CadQuery` (`OCP` B-Rep `.step`/`.stl`) · `ezdxf` (kerf `.dxf`) · `Typst` / `VTK` (`ISO 128` / `ISO 2768-m`) · `Onshape`
+- **Control, DSP & ML:** `Python` (`NumPy`, `SciPy`) · `MATLAB / Simulink` · `LabVIEW DAQ` · `SWT` (`db6`) & `pwelch` DSP · `MFCC` supervised ML · `Gazebo`
