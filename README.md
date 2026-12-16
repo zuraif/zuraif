@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://zuraif.github.io/">
-    <img src="./assets/github-banner.png" alt="Zuraif Ahmed — Electronics & Communication Engineer | Control Systems, Embedded RF, KiCad PCB & B-Rep CAD" width="100%" />
+    <img src="./assets/github-banner.png" alt="Zuraif Ahmed — Embedded Hardware, RF & Control Systems Engineer" width="100%" />
   </a>
 </p>
 
@@ -11,18 +11,11 @@
   <a href="mailto:zuraifruk@gmail.com"><img src="https://img.shields.io/badge/Email-zuraifruk%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/MIT_Manipal-Research_Intern_(2026)-161b22?style=flat-square&labelColor=0d1117" alt="MIT Manipal Research Intern" />
-  <img src="https://img.shields.io/badge/DRDO_LRDE-Top_80_Nationwide-161b22?style=flat-square&labelColor=0d1117" alt="DRDO LRDE Top 80" />
-  <img src="https://img.shields.io/badge/VTU_ECE-9.00%2F10_GPA_(Distinction)-161b22?style=flat-square&labelColor=0d1117" alt="VTU ECE 9.00 GPA" />
-  <img src="https://img.shields.io/badge/ECE_Forum_Head-300%2B_Student_Teams-161b22?style=flat-square&labelColor=0d1117" alt="ECE Forum Head" />
-</p>
-
 ---
 
-### Who I Am
+### Engineering Focus
 
-I am **Zuraif Ahmed**, an **Electronics & Communication Engineering** undergraduate (`9.00 / 10` GPA, First Class with Distinction) based in **Bengaluru**. I engineer deterministic hardware-to-software systems from first principles—bridging **custom KiCad PCBs**, **parametric B-Rep CAD enclosures**, **bare-metal C++ RF firmware**, and **real-time state observers & signal-processing ML**.
+**Electronics & Communication Engineer** based in **Bengaluru, India**, building end-to-end hardware and control systems—from custom KiCad PCBs and parametric B-Rep enclosures to bare-metal C++ RF firmware and real-time state observers. Track record includes real-time chemical reactor fault isolation research at **MIT Manipal** and national selection for **DRDO LRDE** (Top 80 nationwide).
 
 | Embedded & RF Hardware | Deterministic EDA & B-Rep CAD | Control, DSP & Signal ML |
 | :--- | :--- | :--- |
