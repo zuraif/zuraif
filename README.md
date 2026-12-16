@@ -63,29 +63,6 @@
   </tr>
 </table>
 
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/zuraif/LASTLINK/blob/main/docs/HARDWARE_DESIGN.md">
-        <img src="https://raw.githubusercontent.com/zuraif/LASTLINK/main/docs/images/lastlink_pcb_front.png" alt="LASTLINK Shield v5.0 Front PCB (F.Cu UI & GPS Patch)" width="250" />
-      </a>
-      <br />
-      <strong>Front PCB (<code>F.Cu</code> — UI &amp; GNSS Patch)</strong>
-      <br />
-      <sub><code>0.96"</code> I2C OLED · <code>25×25 mm</code> GPS ceramic patch over solid GND · <code>SEL</code>/<code>NXT</code>/<code>SOS</code> switches · buzzer &amp; status LED</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/zuraif/LASTLINK/blob/main/docs/HARDWARE_DESIGN.md">
-        <img src="https://raw.githubusercontent.com/zuraif/LASTLINK/main/docs/images/lastlink_pcb_rear.png" alt="LASTLINK Shield v5.0 Rear PCB (B.Cu ESP32, Ra-02 433 MHz, TP4056, LiPo)" width="250" />
-      </a>
-      <br />
-      <strong>Rear PCB (<code>B.Cu</code> — MCU, 433 MHz RF &amp; Power)</strong>
-      <br />
-      <sub>38-pin <code>ESP32-DevKitC</code> · <code>Ra-02 SX1278</code> (SMA coax) · <code>NEO-6M</code> GNSS · <code>TP4056</code> USB-C charger · <code>103450</code> LiPo</sub>
-    </td>
-  </tr>
-</table>
-
 ---
 
 #### 02 · [Agentic-Skills — Deterministic EDA & Mechanical CAD Pipelines](https://github.com/zuraif/Agentic-Skills)
