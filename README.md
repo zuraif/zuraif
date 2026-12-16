@@ -26,18 +26,65 @@
 ### Flagship Systems & Research
 
 #### 01 · [LASTLINK — Decentralized 433 MHz LoRa Mesh Handheld](https://github.com/zuraif/LASTLINK)
-> [`Repository`](https://github.com/zuraif/LASTLINK) · [`Interactive Digital Twin ↗`](https://sites.google.com/view/lastlinkdt/full-page-embed) · [`Firmware (LASTLINK.cpp)`](https://github.com/zuraif/LASTLINK/blob/main/firmware/LASTLINK.cpp) · [`Hardware Spec`](https://github.com/zuraif/LASTLINK/blob/main/docs/HARDWARE_DESIGN.md) · [`Mechanical Spec`](https://github.com/zuraif/LASTLINK/blob/main/docs/MECHANICAL_SPEC.md) · [`3D Case Study ↗`](https://zuraif.github.io/#/projects/lastlink-lora-mesh)
 
-Zero-infrastructure off-grid emergency communicator running **100% symmetric peer-to-peer C++ firmware** (`ESP32-DevKitC` + `Ra-02 SX1278` + `NEO-6M` GNSS + `SSD1306` OLED), where every handheld acts simultaneously as a field node, multi-hop relay, and offline `192.168.4.1` Wi-Fi triage host.
+<table>
+  <tr>
+    <td width="34%" align="center" valign="middle">
+      <a href="https://github.com/zuraif/LASTLINK">
+        <img src="https://raw.githubusercontent.com/zuraif/LASTLINK/main/docs/images/lastlink_enclosure_assembled.png" alt="LASTLINK v5.0 Assembled Node in Dual-Clear Enclosure" width="250" />
+      </a>
+      <br />
+      <sub><strong>Assembled Node</strong> · Slim 31.6 mm Dual-Clear Enclosure</sub>
+    </td>
+    <td width="66%" valign="top">
+      <p>
+        Zero-infrastructure off-grid emergency communicator running <strong>symmetric peer-to-peer C++ firmware</strong>—every handheld acts simultaneously as a field node, autonomous multi-hop relay, and offline <code>192.168.4.1</code> Wi-Fi triage portal.
+      </p>
+      <p>
+        <a href="https://github.com/zuraif/LASTLINK"><img src="https://img.shields.io/badge/GitHub-zuraif%2FLASTLINK-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8" alt="LASTLINK Repository" /></a>
+        <a href="https://sites.google.com/view/lastlinkdt/full-page-embed"><img src="https://img.shields.io/badge/Live_Demo-Interactive_Digital_Twin-0d1117?style=for-the-badge&logo=googlechrome&logoColor=34d399" alt="Interactive Browser Digital Twin" /></a>
+      </p>
+      <ul>
+        <li><strong>Custom 2-Layer KiCad 8 PCB:</strong> <code>65 × 118 mm</code> FR-4 carrier integrating <code>ESP32-DevKitC</code>, <code>433 MHz Ra-02</code> (<code>SX1278</code>) LoRa, <code>NEO-6M</code> GPS + ceramic patch, <code>SSD1306</code> OLED, and <code>103450</code> LiPo power via <code>TP4056</code>.</li>
+        <li><strong>Deterministic Code-as-CAD:</strong> Parametric <code>CadQuery</code> B-Rep <code>STEP</code>/<code>STL</code> enclosure, <code>0.15 mm</code> kerf-compensated laser <code>DXF</code>s, and a 3-sheet <code>ISO 128</code> A3 <a href="https://github.com/zuraif/LASTLINK/blob/main/hardware/exports/LASTLINK_TechPack.pdf">TechPack PDF</a>.</li>
+        <li><strong>Unified ESP32 Arduino C++ Firmware &amp; Digital Twin:</strong> 44-byte packed binary mesh protocol (keyed <code>FNV-1a</code> MAC, <code>DIO0</code> Light-Sleep wake) paired with the <a href="https://sites.google.com/view/lastlinkdt/full-page-embed">Interactive Browser Digital Twin ↗</a>.</li>
+      </ul>
+      <p>
+        <sub>
+          <a href="https://github.com/zuraif/LASTLINK">Repository</a> ·
+          <a href="https://sites.google.com/view/lastlinkdt/full-page-embed">Live Digital Twin ↗</a> ·
+          <a href="https://github.com/zuraif/LASTLINK/blob/main/firmware/LASTLINK.cpp">Firmware (<code>LASTLINK.cpp</code>)</a> ·
+          <a href="https://github.com/zuraif/LASTLINK/blob/main/hardware/exports/LASTLINK_TechPack.pdf">ISO 128 TechPack PDF</a> ·
+          <a href="https://github.com/zuraif/LASTLINK/blob/main/docs/HARDWARE_DESIGN.md">Hardware Spec</a> ·
+          <a href="https://zuraif.github.io/#/projects/lastlink-lora-mesh">3D Case Study ↗</a>
+        </sub>
+      </p>
+    </td>
+  </tr>
+</table>
 
-- **RF Protocol & Firmware:** Strict **44-byte packed binary `LoRaPacket`** (`1.1 cm` fixed-point `latE7`/`lonE7`, keyed `FNV-1a` MAC `0xA55A9C39`, `32-entry` duplicate ring buffer, `60–240 ms` randomized relay backoff, `DIO0` Light-Sleep wake at `~0.8 mA`).
-- **Shield v5.0 PCB & Slim Enclosure:** `65.0 × 118.0 mm` (`R5`, `1.60 mm` FR-4) 100% THT KiCad 8 carrier PCB (`275` copper segments, `36` vias, `156` pads) inside a **`71.50 × 124.50 × 31.60 mm`** PETG chassis with `3.0 mm` `0.15 mm`-kerf-compensated clear cast acrylic plates and `N52` magnetic front access.
-
-<p align="center">
-  <a href="https://github.com/zuraif/LASTLINK">
-    <img src="./assets/lastlink-cad-composite.png" alt="LASTLINK v5.0 Exploded ISO 128 Assembly and Shaded CAD" width="100%" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/zuraif/LASTLINK/blob/main/docs/HARDWARE_DESIGN.md">
+        <img src="https://raw.githubusercontent.com/zuraif/LASTLINK/main/docs/images/lastlink_pcb_front.png" alt="LASTLINK Shield v5.0 Front PCB (F.Cu UI & GPS Patch)" width="250" />
+      </a>
+      <br />
+      <strong>Front PCB (<code>F.Cu</code> — UI &amp; GNSS Patch)</strong>
+      <br />
+      <sub><code>0.96"</code> I2C OLED · <code>25×25 mm</code> GPS ceramic patch over solid GND · <code>SEL</code>/<code>NXT</code>/<code>SOS</code> switches · buzzer &amp; status LED</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/zuraif/LASTLINK/blob/main/docs/HARDWARE_DESIGN.md">
+        <img src="https://raw.githubusercontent.com/zuraif/LASTLINK/main/docs/images/lastlink_pcb_rear.png" alt="LASTLINK Shield v5.0 Rear PCB (B.Cu ESP32, Ra-02 433 MHz, TP4056, LiPo)" width="250" />
+      </a>
+      <br />
+      <strong>Rear PCB (<code>B.Cu</code> — MCU, 433 MHz RF &amp; Power)</strong>
+      <br />
+      <sub>38-pin <code>ESP32-DevKitC</code> · <code>Ra-02 SX1278</code> (SMA coax) · <code>NEO-6M</code> GNSS · <code>TP4056</code> USB-C charger · <code>103450</code> LiPo</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
