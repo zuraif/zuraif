@@ -22,7 +22,7 @@
 
 ### Who I Am
 
-I am **Zuraif Ahmed**, a final-year **Electronics & Communication Engineering** undergraduate (`9.00 / 10` GPA, First Class with Distinction) based in **Bengaluru / Manipal, India**. I engineer deterministic hardware-to-software systems from first principles—bridging **custom KiCad PCBs**, **parametric B-Rep CAD enclosures**, **bare-metal C++ RF firmware**, and **real-time state observers & signal-processing ML**.
+I am **Zuraif Ahmed**, an **Electronics & Communication Engineering** undergraduate (`9.00 / 10` GPA, First Class with Distinction) based in **Bengaluru**. I engineer deterministic hardware-to-software systems from first principles—bridging **custom KiCad PCBs**, **parametric B-Rep CAD enclosures**, **bare-metal C++ RF firmware**, and **real-time state observers & signal-processing ML**.
 
 | Embedded & RF Hardware | Deterministic EDA & B-Rep CAD | Control, DSP & Signal ML |
 | :--- | :--- | :--- |
